@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App icon: neon red ring with cyan crosshair on matte black -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#FF07070A"
+        android:pathData="M54,4a50,50 0,1 1,0 100a50,50 0,1 1,0 -100z" />
+    <path android:strokeColor="#FFFF1744" android:strokeWidth="5" android:fillColor="#00000000"
+        android:pathData="M54,14a40,40 0,1 1,0 80a40,40 0,1 1,0 -80z" />
+    <path android:strokeColor="#FF00E5FF" android:strokeWidth="5" android:strokeLineCap="round"
+        android:pathData="M54,28L54,44M54,64L54,80M28,54L44,54M64,54L80,54" />
+    <path android:fillColor="#FF00E5FF"
+        android:pathData="M54,50a4,4 0,1 1,0 8a4,4 0,1 1,0 -8z" />
+</vector>
